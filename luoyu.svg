@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 336" width="1080" height="336" role="img" aria-label="Luoyu — Computer Vision and Embodied AI">
+<defs>
+<pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L48 28M0 28L48 0" stroke="#c7d8ef" stroke-width=".8"/></pattern>
+<linearGradient id="fade"><stop offset=".46" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<linearGradient id="shell" x2=".3" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#d6e6ff"/></linearGradient>
+<style>@media(prefers-reduced-motion:no-preference){#bot{animation:float 4s ease-in-out infinite}#eyes{animation:blink 5s infinite;transform-origin:798px 146px}#orbit{animation:spin 14s linear infinite}}@keyframes float{50%{transform:translateY(-10px)}}@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.07)}}@keyframes spin{to{stroke-dashoffset:-200}}</style>
+</defs>
+<rect width="1080" height="336" rx="24" fill="#eef5ff"/>
+<rect width="1080" height="336" rx="24" fill="url(#grid)"/>
+<rect width="1080" height="336" rx="24" fill="url(#fade)" opacity=".84"/>
+<g font-family="Arial, sans-serif" fill="#112751">
+<circle cx="65" cy="68" r="7" fill="#3565ff"/>
+<text x="86" y="74" font-size="17" font-weight="bold" letter-spacing="3">LUOYU-XIAN</text>
+<text x="52" y="196" font-size="126" font-weight="bold" letter-spacing="-8">Luoyu<tspan fill="#3565ff">.</tspan></text>
+<text x="60" y="270" font-size="26">Computer Vision <tspan fill="#3565ff"> × </tspan> Embodied AI</text></g>
+<circle cx="825" cy="161" r="129" fill="#416bff"/>
+<ellipse cx="821" cy="282" rx="98" ry="18" fill="#b5c8f8"/>
+<ellipse cx="821" cy="280" rx="65" ry="11" fill="#7999f3"/>
+<g stroke="#102961" stroke-width="4" stroke-linejoin="round">
+<g id="bot">
+<path d="M855 100l23-51" stroke-width="6"/><circle cx="880" cy="45" r="13" fill="#ffb643"/>
+<path d="M760 186Q762 246 802 252Q878 270 884 181" fill="url(#shell)"/>
+<path d="M853 204q0 39-27 48q48 0 55-55" fill="#98baf8" stroke="none"/>
+<path d="M782 209l37 6" stroke="#3565ff" stroke-linecap="round" stroke-width="9"/>
+<ellipse cx="733" cy="202" rx="17" ry="31" fill="white" transform="rotate(30 733 202)"/>
+<path d="M763 79Q753 79 743 91Q730 108 731 150Q730 178 757 187L832 201Q853 205 872 195L901 179Q916 168 917 123Q918 89 893 80L837 68Q816 64 801 68Z" fill="url(#shell)"/>
+<path d="M853 199Q869 189 869 144Q870 103 860 98L905 91Q921 114 908 166Q903 181 853 199" stroke="none" fill="#98baf8"/>
+<path d="M761 101Q747 99 746 118L745 149Q745 167 764 171L826 182Q846 186 849 165L851 139Q853 118 834 114Z" fill="#112751"/>
+<g id="eyes" stroke="#72f9ee" stroke-width="11" stroke-linecap="round"><path d="M775 128v17M818 136v17"/></g>
+<ellipse cx="896" cy="140" rx="19" ry="26" fill="#3866ff"/><ellipse cx="901" cy="141" rx="8" ry="14" fill="#c4d9ff" stroke="none"/>
+<ellipse cx="907" cy="210" rx="19" ry="33" fill="white" transform="rotate(-24 907 210)"/>
+</g></g>
+<g fill="#ffad36"><path id="spark" d="M665 59q1 28 25 29q-24 2-25 29q-2-27-25-29q23-1 25-29"/><path d="M979 186q2 21 20 22q-18 1-20 22q-1-21-20-22q19-1 20-22"/></g>
+<path id="orbit" d="M653 169Q567 306 790 268Q1037 220 1000 104" fill="none" stroke="#3565ff" stroke-width="3" stroke-dasharray="9 11"/>
+</svg>
