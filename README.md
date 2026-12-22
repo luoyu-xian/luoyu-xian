@@ -1,15 +1,11 @@
-<img src="./dusk.svg" width="100%" alt="Hi, I'm Luoyu · 黄昏时分，一只猫在屋顶看城市亮灯">
+<img src="./luoyu.svg" width="100%" alt="Luoyu · Computer Vision × Embodied AI">
 
-<p align="center"><b>你好，我是落三羽。</b> 计算机专业本科生，喜欢计算机视觉和具身智能。</p>
+### 你好，我是落三羽
 
-<p align="center">
-  <a href="https://github.com/luoyu-xian?tab=repositories">Repositories</a>　✦　<a href="https://github.com/luoyu-xian?tab=stars">Stars</a>
-</p>
+计算机专业本科生，正在学计算机视觉。我很好奇，机器人走进一间陌生的屋子，转了一圈之后，怎么认出自己又回到了起点？
 
-### 🎮 Current quests
+**最近在做**　用 Python 和 PyTorch 做岩石 CT 图像实验，观察裂缝位置变化对模型的影响。
 
-- **视觉实验**　把岩石 CT 里的裂缝移到不同位置，看看模型还能不能找到它。
-- **空间记忆**　机器人听到「回到刚才的路口」时，怎么认出走过的地方？
-- **课余项目**　把十年的原油数据做成看板，也给自己的期末复习写了个刷题网站。
+**课余项目**　把十年的中国原油数据做成交互看板，也给自己写了一个能回顾错题的复习站。
 
-<p align="center"><img src="https://skillicons.dev/icons?i=c,python,pytorch,git&theme=dark" height="40" alt="C · Python · PyTorch · Git"></p>
+[查看仓库 ↗](https://github.com/luoyu-xian?tab=repositories)　 · 　[我的收藏 ↗](https://github.com/luoyu-xian?tab=stars)
